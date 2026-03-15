@@ -1,0 +1,23 @@
+server:
+  port: "8000"
+  mode: "dev"
+
+mysql:
+  host: "mysql"
+  port: 3306
+  user: "root"
+  password: "root123456"
+  database: "comm_platform"
+
+redis:
+  host: "redis"
+  port: 6379
+  password: ""
+  db: 0
+
+jwt:
+  secret: "comm-platform-secret-key-2024"
+  expire_time: 3600
+
+nats:
+  url: "nats://nats:4222"
